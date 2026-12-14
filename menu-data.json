@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-24T14:34:50.052Z",
+  "publishedAt": "2026-12-14T11:51:27.229Z",
   "categories": [
     {
       "name": "SOUPS",
@@ -198,7 +198,7 @@
     },
     {
       "name": "BANKU (LARGE/REGULAR)",
-      "price": "GH₵ 20/10",
+      "price": "GH₵ 15 / 7.50",
       "description": "",
       "categoryId": "cat_02_sidelines-accompaniments",
       "image": "21L.jpeg",
@@ -234,7 +234,7 @@
     },
     {
       "name": "GOAT MEAT",
-      "price": "GH₵ 40",
+      "price": "GH₵ 50",
       "description": "",
       "categoryId": "cat_05_extras",
       "image": "",
@@ -258,7 +258,7 @@
     },
     {
       "name": "BEEF FRIED RICE",
-      "price": "GH₵ 110",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
       "image": "45.jpeg",
@@ -270,7 +270,7 @@
     },
     {
       "name": "SPAGHETTI WITH STIR FRIED BEEF",
-      "price": "GH₵ 100",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_08_pasta",
       "image": "51.jpeg",
@@ -282,7 +282,7 @@
     },
     {
       "name": "YAM CHIPS WITH CHICKEN",
-      "price": "GH₵ 110",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_09_chips",
       "image": "",
@@ -294,7 +294,7 @@
     },
     {
       "name": "MIXED SALAD WITH BAKED BEANS (E&M)",
-      "price": "GH₵ 60",
+      "price": "GH₵ 70",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "",
@@ -318,7 +318,7 @@
     },
     {
       "name": "CERES",
-      "price": "GH₵ 60.00",
+      "price": "GH₵ 80",
       "description": "",
       "categoryId": "cat_12_fruit-juice",
       "image": "",
@@ -330,7 +330,7 @@
     },
     {
       "name": "GULDER",
-      "price": "GH₵ 25.00",
+      "price": "GH₵ 30",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -382,7 +382,7 @@
       "description": "",
       "categoryId": "cat_17_aperitifs",
       "image": "",
-      "isAvailable": true,
+      "isAvailable": false,
       "sortOrder": 0,
       "itemType": "",
       "isFeatured": false,
@@ -462,7 +462,7 @@
     },
     {
       "name": "CHAR GRILLED TILAPIA WITH PEPPER (MEDIUM)",
-      "price": "GH₵ 110",
+      "price": "GH₵ 100",
       "description": "",
       "categoryId": "cat_04_grill",
       "image": "",
@@ -486,7 +486,7 @@
     },
     {
       "name": "BEANS WITH FRIED PLANTAIN AND FISH",
-      "price": "GH₵ 110",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_06_red-red",
       "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372253417-2c964f23a4.jpeg",
@@ -497,16 +497,16 @@
       "id": "item_06_002_beans-with-fried-plantain-and-fish"
     },
     {
-      "name": "FRIED RICE WITH FISH",
-      "price": "GH₵ 110",
+      "name": "FRIED RICE WITH SHRIMPS",
+      "price": "GH₵ 150",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "",
+      "image": "fried rice with shrimps.jpeg",
       "isAvailable": true,
       "sortOrder": 1,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_002_fried-rice-with-fish"
+      "id": "item_07_003_fried-rice-with-shrimps"
     },
     {
       "name": "SPAGHETTI WITH PRAWNS IN TOMATO SAUCE",
@@ -522,7 +522,7 @@
     },
     {
       "name": "POTATO CHIPS WITH CHICKEN",
-      "price": "GH₵ 110",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_09_chips",
       "image": "42C.jpeg",
@@ -534,7 +534,7 @@
     },
     {
       "name": "MIXED SALAD (E&M)",
-      "price": "GH₵ 60",
+      "price": "GH₵ 70",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "",
@@ -558,7 +558,7 @@
     },
     {
       "name": "DON SIMON",
-      "price": "GH₵ 60.00",
+      "price": "GH₵ 80",
       "description": "",
       "categoryId": "cat_12_fruit-juice",
       "image": "",
@@ -570,7 +570,7 @@
     },
     {
       "name": "STAR",
-      "price": "GH₵ 25.00",
+      "price": "GH₵ 30",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -610,7 +610,7 @@
       "description": "",
       "categoryId": "cat_16_liquor",
       "image": "",
-      "isAvailable": true,
+      "isAvailable": false,
       "sortOrder": 1,
       "itemType": "",
       "isFeatured": false,
@@ -678,7 +678,7 @@
     },
     {
       "name": "GBOMA NYANYA",
-      "price": "GH₵ 100",
+      "price": "GH₵ 120",
       "description": "(GBOMA/SPINACH, SMOKED FISH, WELE, SMOKED ANCHOVIES)",
       "categoryId": "cat_03_sauces",
       "image": "gboma nyanya.jpeg",
@@ -690,7 +690,7 @@
     },
     {
       "name": "FRESH FISH",
-      "price": "GH₵ 80",
+      "price": "GH₵ 90",
       "description": "",
       "categoryId": "cat_05_extras",
       "image": "",
@@ -702,7 +702,7 @@
     },
     {
       "name": "BEANS WITH FRIED PLANTAIN AND CHICKEN",
-      "price": "GH₵ 110",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_06_red-red",
       "image": "36.1C.jpeg",
@@ -713,20 +713,20 @@
       "id": "item_06_003_beans-with-fried-plantain-and-chicken"
     },
     {
-      "name": "FRIED RICE WITH SHRIMPS",
+      "name": "FRIED RICE WITH CHICKEN",
       "price": "GH₵ 130",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "fried rice with shrimps.jpeg",
+      "image": "fried rice with chicken.jpeg",
       "isAvailable": true,
       "sortOrder": 2,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_003_fried-rice-with-shrimps"
+      "id": "item_07_004_fried-rice-with-chicken"
     },
     {
       "name": "SPAGHETTI BOLOGNESE",
-      "price": "GH₵ 100",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_08_pasta",
       "image": "",
@@ -738,7 +738,7 @@
     },
     {
       "name": "POTATO CHIPS WITH FISH",
-      "price": "GH₵ 110",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_09_chips",
       "image": "42F.png",
@@ -750,7 +750,7 @@
     },
     {
       "name": "MIXED SALAD WITH BEEF (M)",
-      "price": "GH₵ 80",
+      "price": "GH₵ 100",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "",
@@ -774,7 +774,7 @@
     },
     {
       "name": "FRESHLY SQUEEZED JUICE",
-      "price": "GH₵ 30.00",
+      "price": "GH₵ 35",
       "description": "",
       "categoryId": "cat_12_fruit-juice",
       "image": "",
@@ -786,7 +786,7 @@
     },
     {
       "name": "CLUB",
-      "price": "GH₵ 30.00",
+      "price": "GH₵ 30",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -826,7 +826,7 @@
       "description": "",
       "categoryId": "cat_16_liquor",
       "image": "",
-      "isAvailable": true,
+      "isAvailable": false,
       "sortOrder": 2,
       "itemType": "",
       "isFeatured": false,
@@ -858,7 +858,7 @@
     },
     {
       "name": "PLAIN RICE",
-      "price": "GH₵ 30",
+      "price": "GH₵ 35",
       "description": "",
       "categoryId": "cat_02_sidelines-accompaniments",
       "image": "24L.jpeg",
@@ -870,7 +870,7 @@
     },
     {
       "name": "GARDEN EGG STEW",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "GARDEN EGGS, SMOKED FISH / COW MEAT",
       "categoryId": "cat_03_sauces",
       "image": "garden.jpeg",
@@ -882,7 +882,7 @@
     },
     {
       "name": "SMOKED FISH",
-      "price": "GH₵ 80",
+      "price": "GH₵ 90",
       "description": "",
       "categoryId": "cat_05_extras",
       "image": "",
@@ -905,16 +905,16 @@
       "id": "item_06_004_fried-plantain"
     },
     {
-      "name": "FRIED RICE WITH CHICKEN",
-      "price": "GH₵ 100",
+      "name": "JOLLOF RICE WITH FISH",
+      "price": "GH₵ 130",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "fried rice with chicken.jpeg",
+      "image": "47F2.png",
       "isAvailable": true,
       "sortOrder": 3,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_004_fried-rice-with-chicken"
+      "id": "item_07_005_jollof-rice-with-fish"
     },
     {
       "name": "GRILLED CHICKEN WINGS",
@@ -930,7 +930,7 @@
     },
     {
       "name": "MIXED SALAD WITH STRIPS OF GRILLED CHICKEN BREASTS (M)",
-      "price": "GH₵ 80",
+      "price": "GH₵ 100",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "",
@@ -954,7 +954,7 @@
     },
     {
       "name": "FRESHLY SQUEEZED JUICE IN BOTTLE (350ML)",
-      "price": "GH₵ 35.00",
+      "price": "GH₵ 40",
       "description": "",
       "categoryId": "cat_12_fruit-juice",
       "image": "",
@@ -966,7 +966,7 @@
     },
     {
       "name": "GUINNESS",
-      "price": "GH₵ 20.00",
+      "price": "GH₵ 25",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1026,7 +1026,7 @@
     },
     {
       "name": "PALMNUT SOUP WITH FISH",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "9F.jpeg",
@@ -1062,7 +1062,7 @@
     },
     {
       "name": "SMOKED GRASSCUTTER",
-      "price": "GH₵ 90",
+      "price": "GH₵ 100",
       "description": "Replace with your actual menu item.",
       "categoryId": "cat_05_extras",
       "image": "",
@@ -1085,16 +1085,16 @@
       "id": "item_06_005_kelewele"
     },
     {
-      "name": "JOLLOF RICE WITH FISH",
-      "price": "GH₵ 125",
+      "name": "JOLLOF RICE WITH CHICKEN",
+      "price": "GH₵ 130",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "47F2.png",
+      "image": "47C.png",
       "isAvailable": true,
       "sortOrder": 4,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_005_jollof-rice-with-fish"
+      "id": "item_07_006_jollof-rice-with-chicken"
     },
     {
       "name": "QUARTER GRILLED CHICKEN",
@@ -1134,7 +1134,7 @@
     },
     {
       "name": "BB COCKTAIL",
-      "price": "GH₵ 25.00",
+      "price": "GH₵ 25",
       "description": "",
       "categoryId": "cat_12_fruit-juice",
       "image": "",
@@ -1146,7 +1146,7 @@
     },
     {
       "name": "HUNTERS GOLD",
-      "price": "GH₵ 35.00",
+      "price": "GH₵ 45",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1194,7 +1194,7 @@
     },
     {
       "name": "PALMNUT SOUP WITH (FISH,BEEF,CRAB & WELE)",
-      "price": "GH₵ 140",
+      "price": "GH₵ 160",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "9S.jpeg",
@@ -1206,7 +1206,7 @@
     },
     {
       "name": "JOLLOF RICE",
-      "price": "GH₵ 40",
+      "price": "GH₵ 50",
       "description": "",
       "categoryId": "cat_02_sidelines-accompaniments",
       "image": "27C.jpeg",
@@ -1218,7 +1218,7 @@
     },
     {
       "name": "BEEF SAUCE",
-      "price": "GH₵ 100",
+      "price": "GH₵ 120",
       "description": "SLICED BEEF, GREEN PEPPER, ONION AND CARROT",
       "categoryId": "cat_03_sauces",
       "image": "beef sauce.png",
@@ -1241,20 +1241,20 @@
       "id": "item_05_006_wele"
     },
     {
-      "name": "JOLLOF RICE WITH CHICKEN",
-      "price": "GH₵ 125",
+      "name": "JOLLOF RICE WITH BEEF",
+      "price": "GH₵ 130",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "47C.png",
+      "image": "47B.png",
       "isAvailable": true,
       "sortOrder": 5,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_006_jollof-rice-with-chicken"
+      "id": "item_07_007_jollof-rice-with-beef"
     },
     {
       "name": "GREEN SALAD WITH STRIPS OF CHICKEN BREAST",
-      "price": "GH₵ 70",
+      "price": "GH₵ 90",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "green salad with chicken.jpeg",
@@ -1266,7 +1266,7 @@
     },
     {
       "name": "KISS CIDER",
-      "price": "GH₵ 35.00",
+      "price": "GH₵ 45",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1302,7 +1302,7 @@
     },
     {
       "name": "PALMNUT SOUP WITH BEEF",
-      "price": "GH₵ 140",
+      "price": "GH₵ 150",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "9B.jpeg",
@@ -1326,7 +1326,7 @@
     },
     {
       "name": "GOAT STEW",
-      "price": "GH₵ 160",
+      "price": "GH₵ 150",
       "description": "",
       "categoryId": "cat_03_sauces",
       "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795371242861-59b345931b.jpeg",
@@ -1349,16 +1349,16 @@
       "id": "item_05_007_anchovies-keta-school-boys"
     },
     {
-      "name": "JOLLOF RICE WITH BEEF",
-      "price": "GH₵ 125",
+      "name": "PLAIN RICE WITH SPICY BEEF AND TOMATO SAUCE",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "47B.png",
+      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795451031574-488dfc04be.jpeg",
       "isAvailable": true,
       "sortOrder": 6,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_007_jollof-rice-with-beef"
+      "id": "item_07_008_plain-rice-with-spicy-beef-and-tomato-sauce"
     },
     {
       "name": "MIXED SALAD SPECIAL",
@@ -1374,7 +1374,7 @@
     },
     {
       "name": "HENEIKEN BOTTLE",
-      "price": "GH₵ 35.00",
+      "price": "GH₵ 45",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "PALMNUT SOUP WITH BEEF & FISH",
-      "price": "GH₵ 140",
+      "price": "GH₵ 160",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "9BF.jpeg",
@@ -1445,20 +1445,20 @@
       "id": "item_05_008_okro-mixed-with-spinach-gboma"
     },
     {
-      "name": "PLAIN RICE WITH SPICY BEEF AND TOMATO SAUCE",
-      "price": "GH₵ 100",
+      "name": "PLAIN RICE WITH FRIED FISH AND TOMATO SAUCE",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795451031574-488dfc04be.jpeg",
+      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372402639-9146444c17.jpeg",
       "isAvailable": true,
       "sortOrder": 7,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_008_plain-rice-with-spicy-beef-and-tomato-sauce"
+      "id": "item_07_009_plain-rice-with-fried-fish-and-tomato-sauce"
     },
     {
       "name": "MIXED SALAD WITH TUNA",
-      "price": "GH₵ 80",
+      "price": "GH₵ 100",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "",
@@ -1470,7 +1470,7 @@
     },
     {
       "name": "MINI CLUB",
-      "price": "GH₵ 35.00",
+      "price": "GH₵ 25",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1518,7 +1518,7 @@
     },
     {
       "name": "GROUNDNUT SOUP/PEANUT SOUP(FISH)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "10F.jpeg",
@@ -1542,7 +1542,7 @@
     },
     {
       "name": "GBORVILOLO STEW",
-      "price": "GH₵ 100",
+      "price": "GH₵ 120",
       "description": "",
       "categoryId": "cat_03_sauces",
       "image": "",
@@ -1565,20 +1565,20 @@
       "id": "item_05_009_shrimps-prawns"
     },
     {
-      "name": "PLAIN RICE WITH FRIED FISH AND TOMATO SAUCE",
+      "name": "PLAIN RICE WITH CHICKEN AND TOMATO SAUCE",
       "price": "GH₵ 100",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372402639-9146444c17.jpeg",
+      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372433828-1a5b45fc9b.jpeg",
       "isAvailable": true,
       "sortOrder": 8,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_009_plain-rice-with-fried-fish-and-tomato-sauce"
+      "id": "item_07_010_plain-rice-with-chicken-and-tomato-sauce"
     },
     {
       "name": "COLESLAW",
-      "price": "GH₵ 30",
+      "price": "GH₵ 40",
       "description": "",
       "categoryId": "cat_10_salads",
       "image": "",
@@ -1590,7 +1590,7 @@
     },
     {
       "name": "SMIRNOFF ICE",
-      "price": "GH₵ 25.00",
+      "price": "GH₵ 25",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1626,7 +1626,7 @@
     },
     {
       "name": "GROUNDNUT SOUP/PEANUT SOUP(BEEF)",
-      "price": "GH₵ 140",
+      "price": "GH₵ 150",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "10B.jpeg",
@@ -1650,7 +1650,7 @@
     },
     {
       "name": "GOAT INTESTINE",
-      "price": "GH₵ 20",
+      "price": "GH₵ 25",
       "description": "Replace with your actual menu item.",
       "categoryId": "cat_05_extras",
       "image": "",
@@ -1661,20 +1661,20 @@
       "id": "item_05_010_goat-intestine"
     },
     {
-      "name": "PLAIN RICE WITH CHICKEN AND TOMATO SAUCE",
-      "price": "GH₵ 100",
+      "name": "ASSORTED FRIED RICE",
+      "price": "GH₵ 140",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372433828-1a5b45fc9b.jpeg",
+      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372458339-9fd03a4011.jpeg",
       "isAvailable": true,
       "sortOrder": 9,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_010_plain-rice-with-chicken-and-tomato-sauce"
+      "id": "item_07_011_assorted-fried-rice"
     },
     {
       "name": "SHANDY",
-      "price": "GH₵ 25.00",
+      "price": "GH₵ 25",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1685,8 +1685,8 @@
       "id": "item_13_010_shandy"
     },
     {
-      "name": "GROUNDNUT SOUP/PEANUT SOUP(FISH,BEEF,CRAB & WELE) ",
-      "price": "GH₵ 140",
+      "name": "GROUNDNUT SOUP/PEANUT SOUP(FISH,BEEF,CRAB & WELE)",
+      "price": "GH₵ 160",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "10S.jpeg",
@@ -1709,20 +1709,20 @@
       "id": "item_02_011_fried-yam"
     },
     {
-      "name": "ASSORTED FRIED RICE",
-      "price": "GH₵ 130",
+      "name": "VEGETABLE FRIED RICE",
+      "price": "GH₵ 70",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795372458339-9fd03a4011.jpeg",
+      "image": "vegetable fried rice.jpeg",
       "isAvailable": true,
       "sortOrder": 10,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_011_assorted-fried-rice"
+      "id": "item_07_012_vegetable-fried-rice"
     },
     {
       "name": "SAVANNA",
-      "price": "GH₵ 35.00",
+      "price": "GH₵ 45",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1734,7 +1734,7 @@
     },
     {
       "name": "GROUNDNUT SOUP/PEANUT SOUP WITH BEEF & FISH",
-      "price": "GH₵ 140",
+      "price": "GH₵ 160",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "10BF.jpeg",
@@ -1745,20 +1745,20 @@
       "id": "item_01_012_groundnut-soup-peanut-soup-with-beef-fish"
     },
     {
-      "name": "VEGETABLE FRIED RICE",
-      "price": "GH₵ 70",
+      "name": "FRIED RICE WITH FISH",
+      "price": "GH₵ 110",
       "description": "",
       "categoryId": "cat_07_rice-dishes",
-      "image": "vegetable fried rice.jpeg",
+      "image": "",
       "isAvailable": true,
       "sortOrder": 11,
       "itemType": "",
       "isFeatured": false,
-      "id": "item_07_012_vegetable-fried-rice"
+      "id": "item_07_002_fried-rice-with-fish"
     },
     {
       "name": "ORIGIN BEER",
-      "price": "GH₵ 25.00",
+      "price": "GH₵ 30",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1782,7 +1782,7 @@
     },
     {
       "name": "PANACHE",
-      "price": "GH₵ 20.00",
+      "price": "GH₵ 25",
       "description": "",
       "categoryId": "cat_13_lager-beer-other-drinks",
       "image": "",
@@ -1794,7 +1794,7 @@
     },
     {
       "name": "OKRO SOUP WITH GOAT MEAT, SMOKED FISH & WELE",
-      "price": "GH₵ 150",
+      "price": "GH₵ 170",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "okro with 14.jpeg",
@@ -1806,7 +1806,7 @@
     },
     {
       "name": "OKRO MIXED WITH SPINACH/GBOMA(FISH)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "11F.jpeg",
@@ -1818,7 +1818,7 @@
     },
     {
       "name": "OKRO MIXED WITH SPINACH/GBOMA(FISH)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "WITHOUT OIL",
       "categoryId": "cat_01_soups",
       "image": "okro gboma and fish.jpeg",
@@ -1830,7 +1830,7 @@
     },
     {
       "name": "OKRO MIXED WITH SPINACH/GBOMA(BEEF)",
-      "price": "GH₵ 140",
+      "price": "GH₵ 160",
       "description": "WITHOUT OIL",
       "categoryId": "cat_01_soups",
       "image": "11B.jpeg",
@@ -1842,7 +1842,7 @@
     },
     {
       "name": "OKRO MIXED WITH SPINACH/GBOMA (FISH & BEEF)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "WITHOUT OIL",
       "categoryId": "cat_01_soups",
       "image": "okro w beef and fish.jpeg",
@@ -1854,7 +1854,7 @@
     },
     {
       "name": "OKRO SOUP (FISH)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "WITHOUT SNINACH/GBOMA & OIL",
       "categoryId": "cat_01_soups",
       "image": "okro w fish no oil.jpeg",
@@ -1866,7 +1866,7 @@
     },
     {
       "name": "OKRO MIXED WITH SPINACH/GBOMA(FISH,BEEF,CRAB & WELE)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "11 special.jpeg",
@@ -1878,7 +1878,7 @@
     },
     {
       "name": "OKRO STEW(FISH)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "WITHOUT OIL",
       "categoryId": "cat_01_soups",
       "image": "okro stew w fish.jpeg",
@@ -1890,7 +1890,7 @@
     },
     {
       "name": "GOAT LIGHT SOUP",
-      "price": "GH₵ 160",
+      "price": "GH₵ 200",
       "description": "FOUR PIECES OF GOAT MEAT",
       "categoryId": "cat_01_soups",
       "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795375178302-3e715134e1.jpeg",
@@ -1902,7 +1902,7 @@
     },
     {
       "name": "GOAT LIGHT SOUP",
-      "price": "GH₵ 80",
+      "price": "GH₵ 100",
       "description": "TWO PIECES OF GOAT MEAT",
       "categoryId": "cat_01_soups",
       "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795375489201-dd458ae45c.jpeg",
@@ -1914,7 +1914,7 @@
     },
     {
       "name": "SMOKED GRASSCUTTER LIGHT SOUP",
-      "price": "GH₵ 180",
+      "price": "GH₵ 200",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "https://agbamamirestaurant.github.io/agbamami-menu/images/uploads/1795375206273-1080553584.jpeg",
@@ -1926,7 +1926,7 @@
     },
     {
       "name": "CHICKEN LIGHT SOUP",
-      "price": "GH₵ 100",
+      "price": "GH₵ 140",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "16.jpeg",
@@ -1938,8 +1938,8 @@
     },
     {
       "name": "SMOKED CATFISH (BLOLO) LIGHT SOUP",
-      "price": "GH₵ 80",
-      "description": "",
+      "price": "GH₵ 100 / 120",
+      "description": "MEDIUM(80) / LARGE(120)",
       "categoryId": "cat_01_soups",
       "image": "",
       "isAvailable": true,
@@ -1950,7 +1950,7 @@
     },
     {
       "name": "ADEME(FISH)",
-      "price": "GH₵ 160",
+      "price": "GH₵ 180",
       "description": "",
       "categoryId": "cat_01_soups",
       "image": "ADEF.jpeg",
@@ -1962,7 +1962,7 @@
     },
     {
       "name": "SPICY BEEF IN TOMATOES SAUCE",
-      "price": "GH₵ 100",
+      "price": "GH₵ 150",
       "description": "",
       "categoryId": "cat_03_sauces",
       "image": "",
@@ -1971,6 +1971,18 @@
       "itemType": "",
       "isFeatured": false,
       "id": "item_03_009_spicy-beef-in-tomatoes-sauce"
+    },
+    {
+      "name": "ADORDE (CLAMS)",
+      "price": "GH₵ 40",
+      "description": "",
+      "categoryId": "cat_05_extras",
+      "image": "",
+      "isAvailable": true,
+      "sortOrder": 149,
+      "itemType": "",
+      "isFeatured": false,
+      "id": "men_97a16b31c5c795650a0c33369f741494"
     }
   ],
   "settings": {
